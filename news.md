@@ -8,6 +8,33 @@
 
 | 标题 | 链接 | 日期 | 公众号 |
 | ----------------------------------------------- | ---------- | ---------- | ---------- |
+|ABACUS v3.11.0-beta14 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/02gRwJ1xAF0A19NpGBgZbQ)|2026/12/02|原子算筹|
+|ABACUS还能干这个？助力揭示离子插层调控二维铁磁体的新机制|[网页链接](https://mp.weixin.qq.com/s/XBcZLzyrKSS41uo_YAHkiw)|2026/11/27|原子算筹|
+|ABACUS还能干这个？揭示互联闭孔提升硬碳储钠性能的奥秘|[网页链接](https://mp.weixin.qq.com/s/X33NhQ36n-N3W2zn6AucJA)|2026/11/26|原子算筹|
+|ABACUS还能干这个？从原子尺度解析高温耐磨合金的界面强化|[网页链接](https://mp.weixin.qq.com/s/BhYHTWud4swQHC1zpHp5HA)|2026/11/25|原子算筹|
+|ABACUS还能干这个？揭示二维材料自旋纹理影响自旋–电荷转换的物理机制|[网页链接](https://mp.weixin.qq.com/s/kpV9ssXnt_NkOFjNeh0ATA)|2026/11/19|原子算筹|
+|ABACUS v3.11.0-beta13 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/3XykCMXUHcWQ5CTyU4jKPg)|2026/11/17|原子算筹|
+|ABACUS v3.11.0-beta12 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/zxbON5GnvIcmY8NBN2lFeA)|2026/11/03|原子算筹|
+|ABACUS随机密度泛函理论算法助力北大团队获PAC2026应用组特等奖|[网页链接](https://mp.weixin.qq.com/s/WjrFijTaKHmFxElk6UMY8g)|2026/10/28|原子算筹|
+|新闻 ｜ 北大应物中心团队极端条件温稠密碳模拟研究荣获 PAC2026 应用组特等奖|[网页链接](https://mp.weixin.qq.com/s/xmTUXkPRTDbfEyqwX_rP1Q)|2026/10/27|北京大学力学与工程科学学院|
+|ABACUS还能干这个？揭示氢键网络在液体高次谐波产生中的关键作用|[网页链接](https://mp.weixin.qq.com/s/Bn5W8bjgHvRXUY0h-9mRgA)|2026/10/27|原子算筹|
+|NextCrystal：对称性驱动的 AI 晶体结构预测|[网页链接](https://mp.weixin.qq.com/s/11Gnp0fm47Rhz89Qz7pRfQ)|2026/10/23|原子算筹|
+|ABACUS v3.11.0-beta11 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/3DlqP4T8TwK5eqW7oKoS5Q)|2026/10/21|原子算筹|
+|超智深融，算力圳浓！PAC 2026 并行应用挑战赛总决赛成绩揭晓！|[网页链接](https://mp.weixin.qq.com/s/k2GeAO4MQuY_3LTYvJeBzg)|2026/10/20|PAC并行挑战赛|
+|ABACUS助力机器学习原子模拟，揭示HfO₂界面晶相稳定机制|[网页链接](https://mp.weixin.qq.com/s/zXe5mOEJm0P6AImjXoOdFQ)|2026/10/19|原子算筹|
+|更准的带隙，从国产软件开始——ABACUS+LibRPA 实现赝势–原子轨道框架下的 G⁰W⁰ 计算|[网页链接](https://mp.weixin.qq.com/s/GwyCuLcHi3Kp95U3qUxKmg)|2026/10/15|原子算筹|
+|极端条件下的温稠密碳模拟工作晋级PAC2026应用组决赛|[网页链接](https://mp.weixin.qq.com/s/Jw1TKRT82JL3ZB01-LRZGQ)|2026/10/12|原子算筹|
+|量子化形式极化：理解界面物理的新视角|[网页链接](https://mp.weixin.qq.com/s/gVPzlvuVZTVEFyyfwTVT9A)|2026/10/01|原子算筹|
+|ABACUS v3.11.0-beta10 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/BB6uLyRSQ2vbxRWPiMTAjw)|2026/09/29|原子算筹|
+|ABACUSLab Web 端 Beta 版本发布|[网页链接](https://mp.weixin.qq.com/s/ArNqYpoAVotqZeZA-K5dPA)|2026/09/14|原子算筹|
+|ABACUS v3.11.0-beta9 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/v13tBNGyDXzaf4QtJX-8ow)|2026/09/09|原子算筹|
+|AbacusCopilot微痛上手之过渡态计算|[网页链接](https://mp.weixin.qq.com/s/d9qPLgnQu3vdCcG_6RR9Cg)|2026/09/07|原子算筹|
+|ABACUS 终于有自己的"VASPKIT"了：刚开源，十分钟上手|[网页链接](https://mp.weixin.qq.com/s/1xkaObqfXTLPK0zdAoBwOw)|2026/09/01|原子算筹|
+|第六届 ABACUS 开发者及用户会议成功举办|[网页链接](https://mp.weixin.qq.com/s/BN3WC8EqTf98Ec58pUpwQQ)|2026/08/17|原子算筹|
+|《ABACUS 软件使用和开发手册》V0.3 发布：从功能使用到精度验证，进一步完善中文文档生态|[网页链接](https://mp.weixin.qq.com/s/H2jDo04E6NGPCY7M7u7GwQ)|2026/08/13|原子算筹|
+|ABACUS v3.11.0-beta8 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/-AVlUaVjDbsOe--Bvz7M8g)|2026/08/12|原子算筹|
+|从基础到实践：前沿计算方法与软件应用｜ABACUS暑期培训报名开启|[网页链接](https://mp.weixin.qq.com/s/Nj3XKZtjDxOLHkB_V1sB7A)|2026/08/03|原子算筹|
+|第六届ABACUS开发者及用户会议（8.06-8.09合肥）（第三轮通知）|[网页链接](https://mp.weixin.qq.com/s/281HwHshuFNAVLXK6_YrIA)|2026/07/31|原子算筹|
 |ABACUS v3.11.0-beta7 主要更新列表|[网页链接](https://mp.weixin.qq.com/s/jzEbWBR2LNIE3raHcnhHlA)|2026/07/30|原子算筹|
 |发展 keV 极端高温输运系数计算第一性原理方法揭示铝热稠密等离子体输运性质|[网页链接](https://capt.pku.edu.cn/xwxx/xwxx1/b65e844facba42c58d82ee03e948c6ef.htm)|2026/07/27|原子算筹|
 |GeTe/SnSe 异质结中的增强体光伏效应|[网页链接](https://mp.weixin.qq.com/s/O-sHb6JdeZGbsNFC2wkGZQ)|2026/07/27|原子算筹|
